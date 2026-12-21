@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get your free resource | CivilExperts PMC</title>
+<meta name="description" content="CivilExperts PMC: Digital PMC for builders and developers in Odisha. See how daily project control works on your sites.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><img class="mark" src="logo.png" alt="CivilExperts PMC logo"><div><b>CivilExperts PMC</b><span>Digital PMC for Builders and Developers in Odisha</span></div></div></header>
+<main>
+  <div class="steps"><span class="on">1. Your details</span><span>2. Get your resource</span></div>
+  <div class="grid">
+    <section class="hero">
+      <h1>Get your free resource from CivilExperts PMC</h1>
+      <p>Daily project control for Odisha builders and developers. Know what was planned, what was done, and what is delayed, without calling the site.</p>
+      <ul class="points">
+        <li>Daily progress and manpower in one view</li>
+        <li>Cost control and material tracking</li>
+        <li>Clear targets for tomorrow, with a named owner</li>
+        <li>Made for builders and developers running multiple sites</li>
+      </ul>
+    </section>
+    <section class="card">
+      <form id="accessForm" novalidate>
+        <div class="hp"><label>Leave empty <input type="text" name="hp" tabindex="-1" autocomplete="off"></label></div>
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name">
+        <label for="whatsapp">WhatsApp number</label>
+        <input type="tel" id="whatsapp" name="whatsapp" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number">
+        <label for="role">Your position</label>
+        <select id="role" name="role">
+          <option value="">Select</option>
+          <option>Owner</option><option>Director</option><option>Developer</option><option>Builder</option>
+          <option>Contractor</option><option>Project Head</option><option>Senior PM</option><option>Other</option>
+        </select>
+        <label for="sites">Active construction sites</label>
+        <select id="sites" name="sites">
+          <option value="">Select</option>
+          <option value="1">1</option><option value="2-3">2-3</option><option value="4-6">4-6</option><option value="7+">7+</option>
+        </select>
+        <label class="consent"><input type="checkbox" name="consent"> I agree that CivilExperts PMC may contact me on WhatsApp about this resource and CivilExperts PMC services.</label>
+        <button class="btn" id="submitBtn" type="submit">Get my resource</button>
+        <div class="msg" id="formMsg" role="alert"></div>
+        <p class="privacy">We use your details only to contact you about CivilExperts PMC services. We never share them.</p>
+      </form>
+    </section>
+  </div>
+</main>
+<footer>&copy; CivilExperts PMC | Bhubaneswar, Odisha</footer>
+<script src="config.js"></script>
+<script src="funnel.js"></script>
+</body>
+</html>
